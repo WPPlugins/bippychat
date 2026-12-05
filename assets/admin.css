@@ -1,0 +1,431 @@
+/**
+ * BippyChat Admin Styles
+ * Scoped styles for the WordPress admin dashboard and settings page.
+ */
+
+/* Admin sidebar menu icon styling */
+#adminmenu .toplevel_page_bippychat .wp-menu-image img {
+  width: 18px !important;
+  height: 18px !important;
+  padding: 8px 0 0 0 !important;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+#adminmenu .toplevel_page_bippychat:hover .wp-menu-image img,
+#adminmenu .toplevel_page_bippychat.wp-has-current-submenu .wp-menu-image img {
+  opacity: 1;
+}
+
+/* Scoped BippyChat Admin Styles (Telegram Mini App Dark Theme) */
+.bippy-wrap {
+  max-width: 880px;
+  margin: 20px 20px 40px 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+.bippy-container {
+  background: #0f141c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 28px 32px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Header */
+.bippy-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 24px;
+}
+.bippy-brand {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.bippy-logo-wrap {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: #161e27;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.bippy-logo-img {
+  width: 36px;
+  height: 36px;
+  display: block;
+}
+.bippy-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.bippy-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  line-height: 1.2;
+}
+.bippy-badge-ver {
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(33, 124, 194, 0.2);
+  color: #60a5fa;
+  border: 1px solid rgba(33, 124, 194, 0.4);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+.bippy-subtitle {
+  margin: 4px 0 0;
+  color: #7d8b99;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.bippy-tg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #161e27;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 9px 16px;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+.bippy-tg-btn:hover {
+  background: #1e2936;
+  border-color: #217CC2;
+  color: #60a5fa !important;
+}
+.bippy-tg-btn svg {
+  width: 18px;
+  height: 18px;
+  fill: #217CC2;
+}
+
+/* Success Toast */
+.bippy-toast {
+  background: rgba(16, 185, 129, 0.12);
+  border: none;
+  color: #34d399;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Status Card */
+.bippy-status-card {
+  background: #161e27;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px 22px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.bippy-status-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.bippy-pulse-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.bippy-pulse-dot.active {
+  background: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.25);
+}
+.bippy-pulse-dot.warn {
+  background: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+}
+.bippy-pulse-dot.off {
+  background: #94a3b8;
+  box-shadow: 0 0 0 2px rgba(148, 163, 184, 0.15);
+}
+.bippy-status-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #627487;
+}
+.bippy-status-title {
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 2px;
+  color: #ffffff;
+}
+.bippy-status-pill {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+  border: none;
+}
+.bippy-pill-active {
+  background: rgba(16, 185, 129, 0.15);
+  border: none;
+  color: #34d399;
+}
+.bippy-pill-warn {
+  background: rgba(245, 158, 11, 0.15);
+  border: none;
+  color: #fbbf24;
+}
+
+/* Settings Form Card */
+.bippy-form-card {
+  background: #161e27;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+.bippy-input-group {
+  margin-bottom: 24px;
+}
+.bippy-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+.bippy-input {
+  width: 100% !important;
+  background: #1e2936 !important;
+  border: 1px solid #2a3848 !important;
+  border-radius: 12px !important;
+  color: #ffffff !important;
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  transition: all 0.2s ease !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+.bippy-input:focus {
+  border-color: #217CC2 !important;
+  box-shadow: 0 0 0 3px rgba(33, 124, 194, 0.25) !important;
+}
+.bippy-input-hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #7d8b99;
+  line-height: 1.5;
+}
+
+/* Settings Rows / Switch List */
+.bippy-row-list {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 8px;
+  margin-bottom: 24px;
+}
+.bippy-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.bippy-row:last-child {
+  border-bottom: none;
+}
+.bippy-row-text {
+  flex: 1;
+}
+.bippy-row-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+.bippy-row-desc {
+  font-size: 12px;
+  color: #7d8b99;
+  margin-top: 2px;
+  line-height: 1.4;
+}
+
+/* iOS / Telegram style switch toggle */
+.bippy-switch {
+  position: relative;
+  display: inline-block;
+  width: 48px;
+  height: 28px;
+  flex-shrink: 0;
+}
+.bippy-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  margin: 0 !important;
+}
+.bippy-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.15);
+  transition: 0.25s ease;
+  border-radius: 28px;
+}
+.bippy-slider:before {
+  position: absolute;
+  content: "";
+  height: 22px;
+  width: 22px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.25s ease;
+  border-radius: 50%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+.bippy-switch input:checked + .bippy-slider {
+  background-color: #217CC2;
+  box-shadow: 0 0 14px rgba(33, 124, 194, 0.45);
+}
+.bippy-switch input:checked + .bippy-slider:before {
+  transform: translateX(20px);
+}
+
+/* Submit Button */
+.bippy-btn-primary {
+  background: #217CC2;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: none !important;
+  transition: background-color 0.2s ease;
+}
+.bippy-btn-primary:hover {
+  background: #1a639c;
+  box-shadow: none !important;
+}
+.bippy-btn-primary:active {
+  background: #165282;
+}
+
+/* Mini App Quick Guide Card (Vertical layout) */
+.bippy-guide-card {
+  background: #161e27;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 22px 24px;
+}
+.bippy-guide-title {
+  margin: 0 0 16px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.bippy-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.bippy-step-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+.bippy-step-num {
+  width: 26px;
+  height: 26px;
+  border-radius: 30%;
+  background: rgba(147, 174, 209, 0.15);
+  border: none;
+  color: #93aed1;
+  font-size: 11px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.bippy-step-text {
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.5;
+  flex: 1;
+}
+.bippy-step-text a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 600;
+}
+.bippy-step-text a:hover {
+  text-decoration: underline;
+}
+
+/* Support Callout Banner */
+.bippy-support-banner {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: transparent;
+  border-radius: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+.bippy-support-icon {
+  width: 18px;
+  height: 18px;
+  stroke: #60a5fa;
+  flex-shrink: 0;
+}
+.bippy-support-banner a {
+  color: #38bdf8;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.bippy-support-banner a:hover {
+  color: #7dd3fc;
+}
